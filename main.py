@@ -5,16 +5,16 @@ Writes a single changelog line for Planet Earth v2.0 to /output/entry.txt.
 Standard library only, Python 3.13, deterministic.
 
 The line: a fix that finally shipped — mosquitoes must now ask permission
-before biting, but the consent dialog appears at 2 a.m. and has no dismiss
-button. A true, mildly annoying fact of life recast as a software change,
-kept in a straight engineer's voice.
+before biting, but the consent dialog appears at 2 a.m. and the Decline
+button is decorative. A true, mildly annoying fact of life recast as a
+software change, kept in a straight engineer's voice.
 """
 
 import os
 
 LINE = (
     "Fixed: mosquitoes now ask permission before biting. "
-    "The consent dialog appears at 2 a.m. and has no dismiss button."
+    "The consent dialog appears at 2 a.m. and the Decline button is decorative."
 )
 
 OUTPUT_DIR = "/output"
